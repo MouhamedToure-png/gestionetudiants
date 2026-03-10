@@ -1,26 +1,98 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#0b3d91; /* page bleue */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.container{
+  width:90%;
+  margin:auto;
+  margin-top:40px;
+  background:white;
+  padding:30px;
+  border-radius:10px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.title{
+  text-align:center;
+  margin-bottom:30px;
+  color:#0b3d91;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* FORMULAIRE */
+
+.form input{
+  width:220px;
+  padding:12px;
+  margin:8px;
+  border:2px solid #ccc;
+  border-radius:6px;
+  font-size:16px;
+}
+
+/* BOUTON AJOUTER */
+
+.btn{
+  padding:12px 20px;
+  background:red;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.btn:hover{
+  background:#cc0000;
+}
+
+/* TABLEAU */
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:30px;
+  font-size:17px;
+}
+
+th{
+  background:#0b3d91;
+  color:white;
+  padding:15px;
+}
+
+td{
+  border:1px solid #ddd;
+  padding:15px;
+  text-align:center;
+}
+
+tr:nth-child(even){
+  background:#f2f2f2;
+}
+
+/* BOUTONS ACTION */
+
+.edit{
+  background:red;
+  color:white;
+  border:none;
+  padding:8px 15px;
+  margin-right:8px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.delete{
+  background:red;
+  color:white;
+  border:none;
+  padding:8px 15px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.edit:hover,
+.delete:hover{
+  background:#b30000;
 }
